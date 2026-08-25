@@ -1,3 +1,5 @@
+
+
 <!-- ═══════════════ ClawDSH PUBLIC LANDING START ═══════════════ -->
 
 # ClawDSH
@@ -133,7 +135,7 @@ Running the `next` entry again installs the current release candidate and perfor
 
 ## Source development and project policy
 
-A fresh checkout uses an isolated source-development home, never the public `~/.dsh` home:
+A fresh checkout uses pnpm and an isolated source-development home, never the public `~/.dsh` home:
 
 ```sh
 git clone https://github.com/Fatemoisted/ClawDSH.git
